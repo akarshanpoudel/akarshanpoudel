@@ -1,0 +1,30 @@
+user: akarshanpoudel
+
+show: [about, summary]
+
+count:
+  private: true
+  orgs: true
+  retroactive: false
+
+look:
+  style: classic
+  color: cyan
+  animations: true
+  background: none
+  border: true
+
+cards:
+  about:
+    title: About
+    headline: "Hi, I'm *Akarshan*"
+    lines:
+      - "Backend & full-stack dev working with *Python*, *Django*, and *PostgreSQL*."
+      - "Building *Aangan* (POS + KDS) and *CopyCat* (Latin + Devanagari OCR)."
+      - "Exploring applied *AI/ML* and *LLM benchmark contamination* research."
+    facts:
+      "Based in": "Pokhara, Nepal"
+      "Focus": "Backend · Full-Stack · AI/ML"
+      "Education": "BE Computer Eng., Pokhara Univ."
+  summary:
+    ring: percent
