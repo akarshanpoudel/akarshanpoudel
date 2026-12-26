@@ -36,6 +36,19 @@ jobs:
           config: cool-readme-dotmatrix.yml
           output: ${{ runner.temp }}/cards
 
+      - name: Generate Tech Stack card
+        uses: pedrocatalao/github-cool-readme@v1
+        with:
+          token: ${{ secrets.CARDS_TOKEN }}
+          config: cool-readme-stack.yml
+          output: ${{ runner.temp }}/stack
+
+      - name: Rename Tech Stack card SVGs
+        run: |
+          mkdir -p "$RUNNER_TEMP/cards"
+          cp "$RUNNER_TEMP/stack/about-dark.svg" "$RUNNER_TEMP/cards/stack-dark.svg"
+          cp "$RUNNER_TEMP/stack/about-light.svg" "$RUNNER_TEMP/cards/stack-light.svg"
+
       - name: Publish the cards on the cards branch
         run: |
           if ! ls "$RUNNER_TEMP"/cards/*.svg >/dev/null 2>&1; then echo "No cards: they're off"; exit 0; fi
