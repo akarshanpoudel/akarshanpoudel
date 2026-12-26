@@ -1,0 +1,23 @@
+user: akarshanpoudel
+
+show: [weekly, contributions]
+
+count:
+  private: true
+  orgs: true
+  retroactive: false
+
+look:
+  style: dotmatrix
+  color: green
+  animations: true
+  background: 070d09
+  border: false
+
+cards:
+  weekly:
+    title: Weekly rhythm
+  contributions:
+    title: Notable contributions
+    count: 6
+    open: true
