@@ -14,9 +14,26 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
-      - uses: pedrocatalao/github-cool-readme@v1
+
+      - name: Generate Classic cards
+        uses: pedrocatalao/github-cool-readme@v1
         with:
           token: ${{ secrets.CARDS_TOKEN }}
+          config: cool-readme-classic.yml
+          output: ${{ runner.temp }}/cards
+
+      - name: Generate OLED cards
+        uses: pedrocatalao/github-cool-readme@v1
+        with:
+          token: ${{ secrets.CARDS_TOKEN }}
+          config: cool-readme-oled.yml
+          output: ${{ runner.temp }}/cards
+
+      - name: Generate Dot Matrix cards
+        uses: pedrocatalao/github-cool-readme@v1
+        with:
+          token: ${{ secrets.CARDS_TOKEN }}
+          config: cool-readme-dotmatrix.yml
           output: ${{ runner.temp }}/cards
 
       - name: Publish the cards on the cards branch
