@@ -1,0 +1,24 @@
+user: akarshanpoudel
+
+show: [languages, streaks]
+
+count:
+  private: true
+  orgs: true
+  retroactive: false
+
+look:
+  style: oled
+  color: cyan
+  animations: true
+  background: 070c0d
+  border: false
+
+cards:
+  languages:
+    title: Most used languages
+    count: 6
+    hide: []
+    other: true
+  streaks:
+    title: Streaks
