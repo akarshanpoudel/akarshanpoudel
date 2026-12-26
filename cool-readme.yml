@@ -1,0 +1,43 @@
+user: akarshanpoudel
+
+show: [about, summary, languages, repos, streaks, weekly]
+
+count:
+  private: true
+  orgs: true
+  retroactive: false
+
+look:
+  style: classic
+  color: cyan
+  animations: true
+  background: none
+  border: true
+
+cards:
+  about:
+    title: About
+    headline: "Hi, I'm *Akarshan*"
+    lines:
+      - "Backend & full-stack developer working with *Python*, *Django*, and *PostgreSQL*."
+      - "Building *Aangan* (restaurant POS + KDS) and *CopyCat* (Latin + Devanagari OCR)."
+      - "Exploring applied *AI/ML* and researching *LLM benchmark contamination*."
+    facts:
+      "Based in": "Pokhara, Nepal"
+      "Focus": "Backend · Full-Stack · AI/ML"
+      "Education": "BE Computer Eng., Pokhara Univ."
+  summary:
+    ring: percent
+  languages:
+    title: Most used languages
+    count: 6
+    hide: []
+    other: true
+  repos:
+    title: Top repos
+    count: 6
+    hide: []
+  streaks:
+    title: Streaks
+  weekly:
+    title: Weekly rhythm
