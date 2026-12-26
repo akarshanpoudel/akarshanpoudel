@@ -26,8 +26,8 @@
   <img src="https://raw.githubusercontent.com/akarshanpoudel/akarshanpoudel/cards/weekly-light.svg" width="400" alt="Weekly rhythm">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akarshanpoudel/akarshanpoudel/cards/contributions-dark.svg">
-  <img src="https://raw.githubusercontent.com/akarshanpoudel/akarshanpoudel/cards/contributions-light.svg" width="400" alt="Notable contributions">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akarshanpoudel/akarshanpoudel/cards/stack-dark.svg">
+  <img src="https://raw.githubusercontent.com/akarshanpoudel/akarshanpoudel/cards/stack-light.svg" width="400" alt="Tech stack">
 </picture>
 </p>
 <!-- cool-readme:end -->
