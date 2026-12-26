@@ -33,11 +33,11 @@
 <!-- cool-readme:end -->
 
 <p align="center">
-  <a href="https://aangan-blue.vercel.app/">Aangan</a> ·
-  <a href="https://getcopycat.org">CopyCat</a> ·
-  <a href="https://linkedin.com/in/akarshanpoudel">LinkedIn</a> ·
-  <a href="https://www.researchgate.net/profile/Akarshan-Poudel">ResearchGate</a> ·
-  <a href="mailto:akarshanpoudel123@gmail.com">Email</a>
+  <a href="https://aangan-blue.vercel.app/"><img src="assets/btn-aangan.svg" alt="Aangan"></a>
+  <a href="https://getcopycat.org"><img src="assets/btn-copycat.svg" alt="CopyCat"></a>
+  <a href="https://linkedin.com/in/akarshanpoudel"><img src="assets/btn-linkedin.svg" alt="LinkedIn"></a>
+  <a href="https://www.researchgate.net/profile/Akarshan-Poudel"><img src="assets/btn-researchgate.svg" alt="ResearchGate"></a>
+  <a href="mailto:akarshanpoudel123@gmail.com"><img src="assets/btn-email.svg" alt="Email"></a>
 </p>
 
 ### Selected Projects
