@@ -1,0 +1,27 @@
+user: akarshanpoudel
+
+show: [about]
+
+count:
+  private: false
+  orgs: false
+  retroactive: false
+
+look:
+  style: dotmatrix
+  color: green
+  animations: true
+  background: 070d09
+  border: false
+
+cards:
+  about:
+    title: Tech stack
+    headline: "*Python* & *Django*"
+    lines: []
+    facts:
+      "Backend": "*Django* · DRF · Flask · REST"
+      "Databases": "*PostgreSQL* · MySQL · SQLite"
+      "Frontend": "*Nuxt* · Vue · TypeScript"
+      "AI & ML": "*Scikit-Learn* · Pandas · LangChain"
+      "DevOps": "*Docker* · Git · Railway · Vercel"
