@@ -16,18 +16,18 @@
   <img src="https://raw.githubusercontent.com/akarshanpoudel/akarshanpoudel/cards/languages-light.svg" width="400" alt="Most used languages">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akarshanpoudel/akarshanpoudel/cards/repos-dark.svg">
-  <img src="https://raw.githubusercontent.com/akarshanpoudel/akarshanpoudel/cards/repos-light.svg" width="400" alt="Top repos">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akarshanpoudel/akarshanpoudel/cards/streaks-dark.svg">
+  <img src="https://raw.githubusercontent.com/akarshanpoudel/akarshanpoudel/cards/streaks-light.svg" width="400" alt="Streaks">
 </picture>
 </p>
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akarshanpoudel/akarshanpoudel/cards/streaks-dark.svg">
-  <img src="https://raw.githubusercontent.com/akarshanpoudel/akarshanpoudel/cards/streaks-light.svg" width="400" alt="Streaks">
-</picture>
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akarshanpoudel/akarshanpoudel/cards/weekly-dark.svg">
   <img src="https://raw.githubusercontent.com/akarshanpoudel/akarshanpoudel/cards/weekly-light.svg" width="400" alt="Weekly rhythm">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akarshanpoudel/akarshanpoudel/cards/contributions-dark.svg">
+  <img src="https://raw.githubusercontent.com/akarshanpoudel/akarshanpoudel/cards/contributions-light.svg" width="400" alt="Notable contributions">
 </picture>
 </p>
 <!-- cool-readme:end -->
@@ -36,6 +36,7 @@
   <a href="https://aangan-blue.vercel.app/">Aangan</a> ·
   <a href="https://getcopycat.org">CopyCat</a> ·
   <a href="https://linkedin.com/in/akarshanpoudel">LinkedIn</a> ·
+  <a href="https://www.researchgate.net/profile/Akarshan-Poudel">ResearchGate</a> ·
   <a href="mailto:akarshanpoudel123@gmail.com">Email</a>
 </p>
 
