@@ -1,6 +1,6 @@
 user: akarshanpoudel
 
-show: [weekly, contributions]
+show: [weekly]
 
 count:
   private: true
@@ -17,7 +17,3 @@ look:
 cards:
   weekly:
     title: Weekly rhythm
-  contributions:
-    title: Notable contributions
-    count: 6
-    open: true
