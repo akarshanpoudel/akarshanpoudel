@@ -9,7 +9,7 @@ count:
 
 look:
   style: classic
-  color:  teal
+  color: cyan
   animations: true
   background: none
   border: true
